@@ -1,11 +1,6 @@
-🇨🇭 Yakoubi Yamina | Architecte de l'Écosystème CED                            
-![Version](https://img.shields.io/badge/version-v2.5.0--AUDITED-2ECC40?style=flat-square)
-![Souveraineté](https://img.shields.io/badge/souverainet%C3%A9-100%25%20Suisse-001f3f?style=flat-square)
-![Conformité](https://img.shields.io/badge/conformit%C3%A9-AAOIFI%20%7C%20LPD%2FRGPD-FF851B?style=flat-square)
-![Statut](https://img.shields.io/badge/statut-pause%20strat%C3%A9gique-B10DC9?style=flat-square)
-![Charte](https://img.shields.io/badge/charte-10%20p%C3%B4les-39CCCC?style=flat-square)
+🇨🇭 Yakoubi Yamina | Architecte de l'Écosystème CED  
 
-Version · Souveraineté · Conformité · Statut
+![Version](https://img.shields.io/badge/version-v2.5.0--AUDITED-2ECC40?style=flat-square) ![Souveraineté](https://img.shields.io/badge/souverainet%C3%A9-100%25%20Suisse-001f3f?style=flat-square) ![Conformité](https://img.shields.io/badge/conformit%C3%A9-AAOIFI%20%7C%20LPD%2FRGPD-FF851B?style=flat-square) ![Statut](https://img.shields.io/badge/statut-pause%20strat%C3%A9gique-B10DC9?style=flat-square) ![Charte](https://img.shields.io/badge/charte-10%20p%C3%B4les-39CCCC?style=flat-square)
 
 Fondatrice & Lead Architect | IA Éthique & Souveraineté Numérique | Full Stack & DevOps Souverain
 
